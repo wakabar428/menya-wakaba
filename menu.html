@@ -1,0 +1,77 @@
+<style>
+    body {
+        background: #fffaf5;
+        color: #333;
+        margin: 0;
+        padding: 20px;
+    }
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+    .cards {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+    .card {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 16px;
+        flex: 1;
+    }
+    h1 {
+        color: #b03a2e;
+        font-size: 32px;
+    }
+    nav a {
+        color: #333;
+        text-decoration: none;
+        margin-left: 16px;
+    }
+    @media (max-width: 600px) {
+        .cards {
+            flex-direction: column;
+        }
+    }
+</style>
+<header>
+    <p>麺屋 わかば</p>
+    <nav>
+        <a href="index.html">トップ</a>
+        <a href="menu.html">メニュー</a>
+        <a href="access.html">アクセス</a>
+    </nav>
+</header>
+<h1>メニュー</h1>
+<div class="cards">
+    <div class="card">
+        <h3>醤油ラーメン 850円</h3>
+        <p>鶏と魚介の出汁を合わせた、すっきりした一杯。</p>
+    </div>
+    <div class="card">
+        <h3>味噌ラーメン 950円</h3>
+        <p>コクのある味噌に、炒め野菜をのせました。</p>
+    </div>
+    <div class="card">
+        <h3>餃子 450円</h3>
+        <p>皮はパリッと、中はジューシー。</p>
+    </div>
+    <div class="card">
+        <h3>塩ラーメン 850円</h3>
+        <p>あっさりした塩味。</p>
+    </div>
+    <div class="card">
+        <h3>チャーハン 700円</h3>
+        <p>パラパラに炒めました。</p>
+    </div>
+    <div class="card">
+        <h3>唐揚げ 550円</h3>
+        <p>外はカリッと、中はジューシー。</p>
+    </div>
+</div>
+<footer>
+    <p>営業時間：11:00〜21:00（火曜定休）</p>
+    <p>住所：東京都〇〇区〇〇 1-2-3</p>
+</footer>
